@@ -12,3 +12,11 @@ body{
     padding: 10px 20px;
     box-shadow: 0 5px 15px black;
 }
+
+.center{
+    text-align: center;
+}
+
+.description{
+    font-size: 1.2rem;
+}
