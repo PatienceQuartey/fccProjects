@@ -45,7 +45,11 @@ label:not(.contact-method){
 input:not(.contact-method-radio-btn), textarea{
     background-color: #ffffff1a;
     width: 95%;
-    border: 1px solid gray;
+    border: 1px solid whitesmoke;
     border-radius: 5px;
     padding: 10px;
+}
+
+input, input::placeholder, textarea{
+    color: whitesmoke;
 }
