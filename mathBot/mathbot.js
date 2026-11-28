@@ -24,3 +24,7 @@ console.log("Now, generate a random integer between two values.");
 
 const randomInt = Math.floor(Math.random() * (max - min) + min);
 console.log(randomInt);
+
+
+const numRoundedUp = Math.ceil(3.2);
+console.log(numRoundedUp);
