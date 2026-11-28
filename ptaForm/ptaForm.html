@@ -30,6 +30,22 @@
                 <label for="parent-name">Parent/Guardian Name: </label>
                 <input type="text" name="parent-name" id="parent-name" placeholder="E.g., Nancy Doe" required>
             </fieldset>
+
+            <fieldset>
+                <legend>Preferred Contact Method</legend>
+
+                <label class="contact-method" for="email">Email: </label>
+                <input type="radio" value="email" id="email" name="contact-method" class="contact-method-radio-btn" checked>
+
+                <label class="contact-method" for="phone">Phone: </label>
+                <input type="radio" id="phone" value="phone" name="contact-method" class="contact-method-radio-btn">
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Notes</legend>
+                <label for="notes">Any specific concerns or topics you'd like to discuss?</label>
+                <textarea id="notes" name="notes" rows="4" cols="50"></textarea>
+            </fieldset>
         </form>
     </main>
 </body>
