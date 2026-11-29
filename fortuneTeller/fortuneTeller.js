@@ -10,3 +10,11 @@ const max = 6;
 const randomNumber = Math.floor(Math.random() * (max - min) + min);
 console.log(randomNumber)
 
+let selectedFortune = " ";
+
+if(selectedFortune = 1){
+    console.log(fortune1)
+} else {
+    console.log(fortune2)
+}
+
