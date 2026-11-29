@@ -5,7 +5,8 @@ const fortune4 = "You will find a new hobby soon." ;
 const fortune5 = "It would be wise to avoid the color red today." ;
 
 const min = 1;
-const max = 5;
+const max = 6;
 
 const randomNumber = Math.floor(Math.random() * (max - min) + min);
 console.log(randomNumber)
+
