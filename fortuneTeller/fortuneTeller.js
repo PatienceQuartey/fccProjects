@@ -8,12 +8,18 @@ const min = 1;
 const max = 6;
 
 const randomNumber = Math.floor(Math.random() * (max - min) + min);
-console.log(randomNumber)
+//console.log(randomNumber)
 
 let selectedFortune = randomNumber;
 
-if(selectedFortune ==1){
+if(selectedFortune == 1){
     console.log(fortune1)
 } else if(selectedFortune == 2){
     console.log(fortune2)
-}else{console.log("TBD")}
+} else if(selectedFortune == 3){
+    console.log(fortune3)
+} else if( selectedFortune == 4){
+    console.log(fortune4)
+} else if(selectedFortune == 5){
+    console.log(fortune5)
+} else{console.log("TBD")}
