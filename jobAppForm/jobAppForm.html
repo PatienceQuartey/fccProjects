@@ -20,16 +20,16 @@
                     <legend>Applicant's Details</legend>
 
                     <label for="name">First Name: </label>
-                    <input type="text" name="first-name" id="name" >
+                    <input type="text" name="first-name" id="name" placeholder="e.g., Alice" required>
 
                     <label for="last-name">Last Name: </label>
-                    <input type="text" name="last-name" id="last-name">
+                    <input type="text" name="last-name" id="last-name" placeholder="e.g., Cooper" required>
 
                     <label for="email-contact">Email: </label>
-                    <input type="email" id="email-contact" >
+                    <input type="email" id="email-contact" placeholder="e.g., abc@efg.com" required>
 
                     <label for="phone-num">Phone Number: </label>
-                    <input type="tel" id="phone-num">
+                    <input type="tel" id="phone-num" placeholder="e.g., 000 111 222 33" required>
 
                 </fieldset>
 
@@ -37,14 +37,14 @@
 
                     <legend>Role Availability</legend>
 
-                    <label>Full-Time: </label>
-                    <input>
+                    <label for="full-time">Full-Time: </label>
+                    <input type="radio" name="role-availability" id="full-time" checked>
 
-                    <label>Part-Time: </label>
-                    <input>
+                    <label for="part-time">Part-Time: </label>
+                    <input type="radio" name="role-availability" id="part-time">
 
-                    <label>Fixed-Term: </label>
-                    <input>
+                    <label for="fixed-term">Fixed-Term: </label>
+                    <input type="radio" name="role-availability" id="fixed-term">
 
                 </fieldset>
 
