@@ -1,0 +1,89 @@
+html{
+    background-color: #FEFAF3;
+    height: 100vh;
+    font-family: "Kanit", sans-serif;
+}
+
+main{
+    box-shadow: 0 5px 15px black;
+    border-radius: 20px;
+    padding: 10px 20px;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 600px;
+}
+
+input:user-invalid, select:user-invalid, textarea:user-invalid{
+    border-color: red;
+}
+
+input:user-valid, select:user-valid, textarea:user-valid {
+    border-color: green;
+}
+
+
+input:focus, textarea:focus{
+    border-color: blue;
+    outline: none;
+}
+
+input, textarea{
+    border-radius: 5px;
+    
+}
+
+.submitApp-btn{
+    cursor: pointer;
+    /*border: 2px solid green;*/
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: "Prompt" sans-serif;
+    font-weight: 600;
+
+}
+
+button:hover{
+    background-color: #3030CF;
+    color:#FEFEFE ;
+}
+
+
+
+.radio-group input[type="radio"]:checked{
+    border-color: #FFF83F;
+    background-color: goldenrod;
+    box-shadow: 0 5px 15px goldenrod;
+
+
+}
+
+label input[type="radio"]:checked{
+    color: red;
+}
+
+fieldset{
+    border: 2px solid #e0e6db;
+    border-radius: 5px;
+    padding: 10px;
+
+}
+
+
+h1, h2, h3, p{
+    text-align: center;
+    font-family: "Prompt", sans-serif;
+}
+
+label:not(.availability){
+    display: block;
+}
+
+.radio-group input[type="radio"]:checked + label {
+    color: rebeccapurple;
+}
+
+input:first-of-type::placeholder{
+    font-style: italic;
+}
