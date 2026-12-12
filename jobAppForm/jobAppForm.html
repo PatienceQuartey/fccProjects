@@ -3,6 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="jobAppForm.css">
+
+    <!---FONT LINK START--->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!---FONT LINK END--->
+
     <title>Job Application</title>
 </head>
 <body>
@@ -15,51 +24,66 @@
 
         <div class="container">
             <form class="form-container">
-                <fieldset>
+                <fieldset class="tester">
 
                     <legend>Applicant's Details</legend>
 
-                    <label for="name">First Name: </label>
-                    <input type="text" name="first-name" id="name" placeholder="e.g., Alice" required>
+                    <label for="name">Full Name: </label>
+                    <input type="text" name="name" id="name" placeholder="e.g., Alice Cooper" required minlength="5" maxlength="20">
 
-                    <label for="last-name">Last Name: </label>
-                    <input type="text" name="last-name" id="last-name" placeholder="e.g., Cooper" required>
-
-                    <label for="email-contact">Email: </label>
-                    <input type="email" id="email-contact" placeholder="e.g., abc@efg.com" required>
+                    <label for="email">Email: </label>
+                    <input type="email" name="email" id="email" placeholder="e.g., abc@efg.com" required>
 
                     <label for="phone-num">Phone Number: </label>
-                    <input type="tel" id="phone-num" placeholder="e.g., 000 111 222 33" required>
+                    <input type="tel" name="phone-num" id="phone-num" placeholder="e.g., 000 111 222 33" required>
 
                 </fieldset>
 
-                <fieldset>
+                <fieldset class="radio-group">
 
                     <legend>Role Availability</legend>
+                    
+                    <input type="radio" name="availability" id="full-time" checked>
+                    <label class="availability" for="full-time">Full-Time </label>
 
-                    <label for="full-time">Full-Time: </label>
-                    <input type="radio" name="role-availability" id="full-time" checked>
+                    <input type="radio" name="availability"  id="part-time">
+                    <label class="availability" for="part-time">Part-Time </label>
 
-                    <label for="part-time">Part-Time: </label>
-                    <input type="radio" name="role-availability" id="part-time">
-
-                    <label for="fixed-term">Fixed-Term: </label>
-                    <input type="radio" name="role-availability" id="fixed-term">
-
-                </fieldset>
-
-                <fieldset>
-                    <label> How did you hear of this role? </label>
+                    <input type="radio" name="availability" id="fixed-term">
+                    <label class="availability" for="fixed-term">Fixed-Term: </label>
+                        
 
                 </fieldset>
 
                 <fieldset>
-                    <label>What motivates you to apply for this role?</label>
+                    <label for="position"> How did you hear of this role? </label>
+                    <select id="position">
+                        <option value=""></option>
+                        <option value="puppy-friends-website">Puppy Friends' Website</option>
+                        <option value="linkedIn">LinkedIn</option>
+                        <option value="employee-referral">Employee Referral</option>
+                        <option value="social-media">Social Media (e.g., Twitter, TikTok, etc)</option>
+                        <option value="search-engine">Search Engine (e.g., Google, Bing, etc)</option>
+                        <option value="other">Other - Not Listed</option>
+                    </select>
+
                 </fieldset>
 
                 <fieldset>
-                    <label>Is there any further information you would like to inform us of?</label>
+
+                    <label for="message">What motivates you to apply for this role?</label>
+                    <textarea id="message" name="message" rows="10" cols="50" required minlength="50"></textarea>
+
                 </fieldset>
+
+                <fieldset>
+                    <label for="add-message">Is there any further information you would like to inform us of?</label>
+                    <textarea id="add-message" name="add-message" rows="5" cols="50"></textarea>
+                </fieldset>
+
+                <button type="submit" class="submitApp-btn">
+                    Submit Application
+                </button>
             </form>
         </div>
 
